@@ -1,0 +1,162 @@
+{
+  "CFR": {
+    "all_XREF": [
+      {
+        "ID": "20261118",
+        "REFID": "4",
+        "text": "Link to an amendment published at 91 FR 74105, Nov. 18, 2026."
+      },
+      {
+        "ID": "20261118",
+        "REFID": "5",
+        "text": "Link to an amendment published at 91 FR 74105, Nov. 18, 2026."
+      },
+      {
+        "ID": "20261118",
+        "REFID": "7",
+        "text": "Link to an amendment published at 91 FR 74109, Nov. 18, 2026."
+      }
+    ],
+    "distinct_NODEs": 6673,
+    "distinct_section_designations": 6164,
+    "hierarchy_records": 6673,
+    "hierarchy_types": {
+      "CHAPTER": 22,
+      "PART": 103,
+      "SECTION": 6164,
+      "SUBCHAP": 24,
+      "SUBJGRP": 238,
+      "SUBPART": 100,
+      "TITLE": 22
+    },
+    "img_elements": 374,
+    "p_elements_anywhere": 166645,
+    "p_elements_inside_sections": 165004,
+    "raw_section_records": 6164,
+    "section_designations_starting_double_section_sign": 35,
+    "section_headings_containing_reserved": 145,
+    "untyped_DIV_elements": 6239,
+    "xml_bytes": 88213456,
+    "xml_sha256": "439478fa07d1dacde51679c7621167d6ca5ed5d8495f7f48fd021ddbc46ce616"
+  },
+  "USC": {
+    "all_hrefs": 119455,
+    "all_idrefs": 344,
+    "distinct_identifier_strings": 58914,
+    "grouped_section_records": 45,
+    "grouped_status": {
+      "repealed": 45
+    },
+    "identified_record_types": {
+      "chapter": 72,
+      "clause": 10890,
+      "item": 181,
+      "level": 2,
+      "paragraph": 16608,
+      "part": 185,
+      "section": 2162,
+      "subchapter": 165,
+      "subclause": 3697,
+      "subitem": 33,
+      "subparagraph": 17349,
+      "subpart": 103,
+      "subsection": 7473,
+      "subtitle": 11,
+      "title": 1
+    },
+    "identified_records": 58932,
+    "identifiers_appearing_more_than_once": {
+      "/us/usc/t26/s1202/b/4": 2,
+      "/us/usc/t26/s1202/b/4/A": 2,
+      "/us/usc/t26/s1202/b/4/B": 2,
+      "/us/usc/t26/s1563/f/2": 2,
+      "/us/usc/t26/s1563/f/2/A": 2,
+      "/us/usc/t26/s1563/f/2/B": 3,
+      "/us/usc/t26/s45X/d/4": 2,
+      "/us/usc/t26/s45Y/b/1/E": 2,
+      "/us/usc/t26/s6011/e/6": 2,
+      "/us/usc/t26/s6055/c/3": 2,
+      "/us/usc/t26/s6056/c/3": 2,
+      "/us/usc/t26/s6225/c/2/F": 2,
+      "/us/usc/t26/s7508A/f": 2,
+      "/us/usc/t26/s7701/p/1": 2,
+      "/us/usc/t26/s7701/p/2": 2,
+      "/us/usc/t26/s9816/a/1/C/iv": 2,
+      "/us/usc/t26/stD/ch38": 2
+    },
+    "idref_results": {
+      "unique": 344
+    },
+    "literal_same_title_uri_results_by_tag_context": {
+      "a/notes": {
+        "absent": 4,
+        "unique": 1
+      },
+      "ref/body": {
+        "unique": 6
+      },
+      "ref/note": {
+        "unique": 1
+      },
+      "ref/notes": {
+        "absent": 305,
+        "unique": 11468
+      },
+      "ref/toc": {
+        "absent": 29,
+        "multiple": 2,
+        "unique": 2956
+      }
+    },
+    "literal_same_title_uri_results_ref_and_a": {
+      "absent": 338,
+      "multiple": 2,
+      "unique": 14432
+    },
+    "other_href_scope_by_tag": {
+      "a": 3,
+      "ref": 104680
+    },
+    "raw_a_tags": 8,
+    "raw_ref_tags": 119791,
+    "raw_section_tags": 2277,
+    "release_metadata": "Online@119-154",
+    "same_parent_number_groups": [
+      "/us/usc/t26/s1202/b/4",
+      "/us/usc/t26/s1563/f/2",
+      "/us/usc/t26/s1563/f/2/B",
+      "/us/usc/t26/s45X/d/4",
+      "/us/usc/t26/s45Y/b/1/E",
+      "/us/usc/t26/s6011/e/6",
+      "/us/usc/t26/s6055/c/3",
+      "/us/usc/t26/s6056/c/3",
+      "/us/usc/t26/s6225/c/2/F",
+      "/us/usc/t26/s7508A/f",
+      "/us/usc/t26/s7701/p/1",
+      "/us/usc/t26/s7701/p/2",
+      "/us/usc/t26/s9816/a/1/C/iv",
+      "/us/usc/t26/stD/ch38"
+    ],
+    "sample_45X_d_4_headings_in_document_order": [
+      "33 So in original. There are two pars. (4). Sale of integrated components",
+      "3 Restrictions relating to prohibited foreign entities"
+    ],
+    "section_status": {
+      "omitted": 2,
+      "renumbered": 17,
+      "repealed": 241,
+      "reserved": 2,
+      "unmarked": 1900
+    },
+    "unnumbered_provisos": [
+      [
+        "proviso",
+        "/us/usc/t26/s3231/d",
+        "body"
+      ]
+    ],
+    "xml_bytes": 55905749,
+    "xml_sha256": "6f352050ca855d7ff28ffafdb5da3a3c5b6242b563946324660c16d06b348acf",
+    "zip_sha256": "c34378ca29f93817213ee7fcf550b09cdb74096da4ba3e059c6b7c5dce2da605"
+  }
+}

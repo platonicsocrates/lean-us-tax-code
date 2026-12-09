@@ -1,0 +1,200 @@
+{
+  "sources": {
+    "usc_url": "https://uscode.house.gov/download/releasepoints/us/pl/119/154/xml_usc26@119-154.zip",
+    "usc_release": "Public Law 119-154, December 2, 2026",
+    "cfr_url": "https://www.govinfo.gov/bulkdata/ECFR/title-26/ECFR-title26.xml",
+    "cfr_graphics_url": "https://www.govinfo.gov/bulkdata/ECFR/title-26/ECFR-title26-graphics.zip",
+    "cfr_http_last_modified": "2026-12-08T22:21:00Z",
+    "downloaded_utc": "2026-12-09",
+    "sha256": {
+      "usc26-119-154.zip": "c34378ca29f93817213ee7fcf550b09cdb74096da4ba3e059c6b7c5dce2da605",
+      "usc26.xml": "6f352050ca855d7ff28ffafdb5da3a3c5b6242b563946324660c16d06b348acf",
+      "ecfr26-graphics.zip": "bbef15baa5b1abf03beca8b44f678a7b6d5e619a9eb10cd16924cca85efe072f",
+      "ecfr26.xml": "439478fa07d1dacde51679c7621167d6ca5ed5d8495f7f48fd021ddbc46ce616"
+    }
+  },
+  "raw_source": {
+    "section_11b": {
+      "text": "The amount of the tax imposed by subsection (a) shall be 21 percent of taxable income.",
+      "percent": 21
+    },
+    "usc_tag_ref": 119791,
+    "usc_xhtml_a": 8,
+    "usc_sections_by_xml_status": {
+      "omitted": 2,
+      "renumbered": 17,
+      "repealed": 241,
+      "reserved": 2,
+      "unmarked": 1900
+    },
+    "usc_all_section_elements": 2277,
+    "cfr_external_amendment_tags": 3,
+    "cfr_image_elements": 374,
+    "matching_graphics_archive_members": 374,
+    "cfr_volume_amendment_labels": [
+      [
+        "1",
+        "Dec. 1, 2026"
+      ],
+      [
+        "2",
+        "July 9, 2026"
+      ],
+      [
+        "3",
+        "Nov. 9, 2026"
+      ],
+      [
+        "4",
+        "June 12, 2026,fm"
+      ],
+      [
+        "5",
+        "May 20, 2025"
+      ],
+      [
+        "6",
+        "Nov. 17, 2025,fm"
+      ],
+      [
+        "7",
+        "Nov. 18, 2026"
+      ],
+      [
+        "8",
+        "Sept. 17, 2024,fm"
+      ],
+      [
+        "9",
+        "Sept. 30, 2026"
+      ],
+      [
+        "10",
+        "Jan. 19, 2025"
+      ],
+      [
+        "11",
+        "Dec. 15, 2025 (fm)"
+      ],
+      [
+        "12",
+        "Aug. 21, 2026"
+      ],
+      [
+        "13",
+        "Nov. 24, 2025 (fm)"
+      ],
+      [
+        "14",
+        "Oct. 16, 2026"
+      ],
+      [
+        "15",
+        "Nov. 9, 2026"
+      ],
+      [
+        "16",
+        "July 24, 2026"
+      ],
+      [
+        "17",
+        "Aug. 10, 2026"
+      ],
+      [
+        "18",
+        "May 1, 2026 (fm)"
+      ],
+      [
+        "19",
+        "Dec. 7, 2026"
+      ],
+      [
+        "20",
+        "Nov. 27, 2026"
+      ],
+      [
+        "21",
+        "Mar. 13, 2002"
+      ],
+      [
+        "22",
+        "Nov. 18, 2026"
+      ]
+    ]
+  },
+  "inventory_columns": [
+    "nodes",
+    "section_records",
+    "marked_section_records",
+    "numbered_statutory_subdivisions",
+    "regulatory_P_blocks",
+    "roots"
+  ],
+  "usc": [
+    58933,
+    2162,
+    262,
+    56231,
+    0,
+    1
+  ],
+  "cfr": [
+    6673,
+    6164,
+    145,
+    0,
+    165004,
+    22
+  ],
+  "included_occurrences": 97020,
+  "outcomes": {
+    "present": 94015,
+    "marked": 609,
+    "grouped": 110,
+    "multiple": 30,
+    "absent": 2256
+  },
+  "duplicate_direct_addresses": {
+    "usc": 17,
+    "cfr": 0
+  },
+  "occurrences_by_method": {
+    "ecfr.xref": {
+      "external": 3
+    },
+    "prose.cfr.section": {
+      "explicit-other-title": 5,
+      "indexed": 46501
+    },
+    "prose.cfr.usc": {
+      "indexed": 1810
+    },
+    "prose.usc.relative": {
+      "indexed": 18326,
+      "qualified-relative": 2142
+    },
+    "prose.usc.section": {
+      "explicit-other-law": 1014,
+      "indexed": 15267
+    },
+    "uslm.idref": {
+      "indexed": 344
+    },
+    "uslm.ref": {
+      "external": 104680,
+      "indexed": 14767
+    },
+    "xhtml.a": {
+      "external": 3,
+      "indexed": 5
+    }
+  },
+  "all_occurrences_in_ledger": 204867,
+  "distinct_lookup_keys_queried": 21600,
+  "duplicate_45X_d_4_source_records": [
+    4676,
+    4677
+  ],
+  "footnote_targets": 325,
+  "proof_data_modules": 174
+}

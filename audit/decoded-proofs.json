@@ -1,0 +1,19 @@
+{
+  "decoded_reference_occurrences": 97020,
+  "decoded_target_records": 72408,
+  "distinct_decoded_query_addresses": 21600,
+  "proved_counts_in_record_order": [
+    94015,
+    609,
+    110,
+    30,
+    2256,
+    17,
+    0
+  ],
+  "root_reachable_outline_pages": {
+    "cfr": 140,
+    "usc": 1228
+  },
+  "root_reachable_query_pages": 791
+}

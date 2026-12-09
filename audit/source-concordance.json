@@ -1,0 +1,16 @@
+{
+  "cfr_sha256": "439478fa07d1dacde51679c7621167d6ca5ed5d8495f7f48fd021ddbc46ce616",
+  "duplicate_address_rows": 35,
+  "duplicate_sibling_rows": 28,
+  "graphics_zip_sha256": "bbef15baa5b1abf03beca8b44f678a7b6d5e619a9eb10cd16924cca85efe072f",
+  "independently_recomputed_row_outcomes": 204867,
+  "indexed_outcomes": 97020,
+  "matched_unique_regulatory_graphics": 374,
+  "note_records": 325,
+  "ordered_outline_records_and_provenance": 65606,
+  "prose_rows_with_matching_text_and_origin": 85065,
+  "publisher_tagged_reference_rows": 119802,
+  "reference_summary_cells": 42,
+  "target_records_and_aliases": 72408,
+  "usc_sha256": "6f352050ca855d7ff28ffafdb5da3a3c5b6242b563946324660c16d06b348acf"
+}

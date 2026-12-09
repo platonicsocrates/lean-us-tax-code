@@ -1,0 +1,28 @@
+{
+  "axiom_reports": [
+    "'Tax.Snapshot.statute_ok' does not depend on any axioms",
+    "'Tax.Snapshot.regulations_ok' does not depend on any axioms",
+    "'Tax.Snapshot.citations_ok' does not depend on any axioms",
+    "'Tax.Snapshot.every_included_query' depends on axioms: [propext, Quot.sound]",
+    "'Tax.Snapshot.exact_lookup' depends on axioms: [propext]",
+    "'Tax.Snapshot.repeated_code_addresses' depends on axioms: [propext]",
+    "'Tax.Snapshot.no_occurrence_lost_or_repeated' depends on axioms: [propext]",
+    "'Tax.Snapshot.all_outcomes' depends on axioms: [propext]",
+    "'Tax.Snapshot.two_paragraphs_45X_d_4' depends on axioms: [propext, Quot.sound]",
+    "'Tax.Section11.additive' does not depend on any axioms",
+    "'Tax.Section11.rate' depends on axioms: [propext]",
+    "'Tax.Section11.splitWithoutLoss' depends on axioms: [propext]",
+    "'Tax.Section11.fractionalBound' depends on axioms: [propext]"
+  ],
+  "elapsed_seconds": 142.3,
+  "fresh_object_directory": true,
+  "passed_modules": 179,
+  "rejected_controls": {
+    "SelfParent.lean": "error tactic 'decide' proved that the proposition",
+    "WrongDuplicate.lean": "error tactic 'decide' proved that the proposition",
+    "WrongTaxRate.lean": "error tactic 'decide' proved that the proposition"
+  },
+  "source_fingerprint_sha256": "dc5a27a5e6ab60d7fe146d690437e268192c605f194c789c879c8d96b34739d2",
+  "toolchain": "Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)",
+  "trust": 0
+}

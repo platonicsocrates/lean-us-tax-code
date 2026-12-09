@@ -1,0 +1,21 @@
+{
+  "fresh_original_controls": 3,
+  "lean": "Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)",
+  "mutations": {
+    "cfr_root_with_self_parent": {
+      "compiler_exit": "rejected",
+      "diagnostic": "Tax/Generated/CFR000.lean:12:12: error: tactic 'decide' proved that the proposition\n  shapeOK true cfr0_0Rows 1 = true\nis false\nTax/Generated/CFR000.lean:12:36: error: tactic 'decide' proved that the proposition\n  inventory cfr0_0Rows = { nodes := 48, sections := 41, paragraphs := 1015, roots := 1 }\nis false",
+      "file": "Tax/Generated/CFR000.lean"
+    },
+    "false_multiplier_in_actual_rate_proof": {
+      "compiler_exit": "rejected",
+      "diagnostic": "Tax/Section11.lean:13:2: error: type mismatch\n  Nat.mul_add 22 a b\nhas type\n  22 * (a + b) = 22 * a + 22 * b : Prop\nbut is expected to have type\n  exactTax (a + b) = exactTax a + exactTax b : Prop",
+      "file": "Tax/Section11.lean"
+    },
+    "present_query_changed_to_absent": {
+      "compiler_exit": "rejected",
+      "diagnostic": "Tax/Generated/Lookup000.lean:13:24: error: tactic 'decide' proved that the proposition\n  (look0_0Refs.all fun q => q.valid bounds look0_0Idx 0 653016932402699776304) = true\nis false\nTax/Generated/Lookup000.lean:13:36: error: tactic 'decide' proved that the proposition\n  blockCounts look0_0Idx look0_0Refs = { present := 104 }\nis false",
+      "file": "Tax/Generated/Lookup000.lean"
+    }
+  }
+}
