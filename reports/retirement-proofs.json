@@ -1,0 +1,57 @@
+{
+  "lean_version": "Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)",
+  "trust": 0,
+  "source_xml_sha256": "6f352050ca855d7ff28ffafdb5da3a3c5b6242b563946324660c16d06b348acf",
+  "source_passages": [
+    "s401/a/39/B/i/II/content",
+    "s401/a/39/B/i/III/content",
+    "s401/a/39/B/ii/chapeau",
+    "s401/a/9/C/i/I/content",
+    "s401/a/9/C/i/II/content",
+    "s401/a/9/C/i/chapeau",
+    "s401/a/9/C/v/I/content",
+    "s401/a/9/C/v/II/content",
+    "s72/p/2/A/chapeau",
+    "s72/p/2/A/continuation",
+    "s72/p/2/A/i/I/content",
+    "s72/p/2/A/i/II/content",
+    "s72/p/2/A/i/chapeau",
+    "s72/p/2/A/ii/content",
+    "s72/p/6/A/chapeau",
+    "s72/p/6/A/i/content",
+    "s72/p/6/A/ii/content",
+    "s72/p/6/C/i/I/content",
+    "s72/p/6/C/i/II/content",
+    "s72/p/6/C/ii/I/content",
+    "s72/p/6/C/ii/II/content",
+    "s72/p/6/C/ii/chapeau",
+    "s72/p/6/C/iii/I/content",
+    "s72/p/6/C/iii/II/content",
+    "s72/t/11/F/iii/I/content",
+    "s72/t/11/F/iii/II/content",
+    "s72/t/11/F/iii/III/content",
+    "s72/t/11/F/iii/chapeau",
+    "s72/t/8/F/iii/content"
+  ],
+  "module_sha256": {
+    "RetirementTerms.lean": "050ec9e257392d92cf5edecb46ef9e5eea76b79e9cdc69e1bfebc4b866a67150",
+    "PublishedRetirement.lean": "a2e5fa8fb273cb1410567822a05159259cd30f634a311f9bb69d09533079e753",
+    "RetirementConflicts.lean": "ed9c13de8105bed1d8a785eadb038731ebe382ff3baa56bc468b7aefde9a896a"
+  },
+  "theorems": [
+    "'Tax.Retirement.age_overlap_iff' depends on axioms: [propext, Quot.sound]",
+    "'Tax.Retirement.no_single_applicable_age' depends on axioms: [propext, Quot.sound]",
+    "'Tax.Retirement.first_distribution_years' does not depend on any axioms",
+    "'Tax.Retirement.disputed_loan_days' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Tax.Retirement.from_applicable_date_both_agree' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Tax.Retirement.wildfire_first_day' does not depend on any axioms",
+    "'Tax.Retirement.wildfire_loan_caps' does not depend on any axioms",
+    "'Tax.Retirement.wildfire_75000_loan' does not depend on any axioms",
+    "'Tax.Retirement.indexed_clause_contents' does not depend on any axioms"
+  ],
+  "rejected_false_claims": [
+    "only_the_earlier_age_clause_applies",
+    "the_two_loan_windows_agree_on_january_7",
+    "the_printed_clause_contains_the_indexed_dollar_base"
+  ]
+}

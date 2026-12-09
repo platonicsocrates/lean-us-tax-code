@@ -118,6 +118,9 @@ def main():
         match = re.search(r"depends on axioms: \[(.*?)\]", line)
         if not match or set(match[1].split(", ")) - {"propext", "Quot.sound", "Classical.choice"}:
             raise RuntimeError("Unexpected dependency: " + line)
+    from check_retirement import verify as verify_retirement
+
+    retirement = verify_retirement(exe)
     record = {
         "status": "passed",
         "toolchain": version,
@@ -128,11 +131,14 @@ def main():
         "elapsed_seconds": round(time.monotonic() - start, 1),
         "axiom_reports": deps,
         "checked_files": sorted(f for f, _ in built),
+        "retirement_theorems": retirement["theorems"],
     }
     opts.record.parent.mkdir(parents=True, exist_ok=True)
     opts.record.write_text(json.dumps(record, indent=2) + "\n")
     print(root[1], flush=True)
     print(f'PASS: {len(built)} modules in {record["elapsed_seconds"]} seconds.', flush=True)
+    print(f'Checked {len(retirement["theorems"])} retirement theorems and '
+          f'{len(retirement["rejected_false_claims"])} false controls.', flush=True)
 
 
 if __name__ == "__main__":

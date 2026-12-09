@@ -90,3 +90,19 @@ python3 audit/mutations.py --lean lean
 The XML parser, projection policy, the government’s metadata, and the correspondence of formal definitions to legal meaning are part of the audit’s trust boundary. The independent comparison gives evidence of transcription fidelity for these snapshots. Applying every tax rule to real taxpayers requires formalizing additional substantive rules and validating the interpretations, dates and exceptions.
 
 **Signed by the independent verification agent, December 9, 2026.**
+
+## Independent addendum on retirement provisions
+
+**Pass for all nine focused theorems.** I rebuilt the three modules from source in an empty directory with Lean 4.19.0, `--trust=0` and warnings treated as errors. Five theorems reported no axiom dependencies. The remaining four used only Lean’s standard logical foundations. I separately read the original House XML and checked the signs of the age comparisons, the date endpoints, the loan limits and their units. The project’s reproduction command also passed. [Theorems](../findings/RetirementConflicts.lean) · [Source and assumptions](../findings/README.md)
+
+Under ordinary anniversary-year arithmetic, 1959 is the only year satisfying both age assignments. For the example of a July 1959 birth and retirement in 2030, the two readings give April 1, 2033 and April 1, 2035. Treasury acknowledged the overlap and proposed age 73. I found the 1959 paragraph reserved in the bundled regulation. [Final rule, note 7](https://www.govinfo.gov/content/pkg/FR-2024-07-19/html/2024-14542.htm) · [Proposed rule](https://www.govinfo.gov/content/pkg/FR-2024-07-19/html/2024-14543.htm)
+
+The wildfire declaration confirms the January 7, 2025 incident and January 8 declaration. I independently calculated days 740 and 741 after enactment. Both statutory loan windows end July 7. For the hypothetical qualified participant, the model assumes residence in the disaster area, economic loss, plan adoption, qualifying loan terms and no prior-year or outstanding loans. The $200,000 is the present value of the nonforfeitable accrued benefit after excluding accumulated deductible employee contributions. A January 7 loan of $75,000 exceeds the $50,000 ordinary ceiling and falls within the $100,000 enhanced ceiling. Which ceiling the model selects depends on the statutory start date. [Federal declaration](https://www.govinfo.gov/content/pkg/FR-2025-08-19/html/2025-15716.htm) · [IRS loan guidance](https://www.irs.gov/newsroom/disaster-relief-frequent-asked-questions-retirement-plans-and-iras-under-the-secure-20-act-of-2022)
+
+I rebuilt four altered copies. Changing the age threshold from 74 to 73 defeated the overlap proof. Giving both loan windows the same start defeated the January 7 counterexample. Shortening the imported window by a day defeated agreement on the closing date. Correcting the long-term-care citation to clause (III) defeated the finding about the missing dollar base in clause (II). In separate copies of the XML, the age and end-date edits each produced the expected changed input. Lean rejected the old witness and accepted the revised one in each case. Rewording the imported start date triggered the source checker’s rejection at the exact clause. These checks cover the literal statutory models and their stated assumptions. Administrative guidance and actual participant eligibility require separate evidence.
+
+```text
+Verified 9 theorems using 29 statutory passages; Lean rejected 3 false controls.
+```
+
+**Signed by the independent verification agent, December 9, 2026.**

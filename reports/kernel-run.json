@@ -5,7 +5,7 @@
   "regenerated_from_xml": true,
   "lean_source_fingerprint_sha256": "dc5a27a5e6ab60d7fe146d690437e268192c605f194c789c879c8d96b34739d2",
   "compiled_modules": 179,
-  "elapsed_seconds": 100.1,
+  "elapsed_seconds": 134.9,
   "axiom_reports": [
     "'Tax.Snapshot.statute_ok' does not depend on any axioms",
     "'Tax.Snapshot.regulations_ok' does not depend on any axioms",
@@ -201,5 +201,16 @@
     "Tax/Kernel.lean",
     "Tax/PublishedRate.lean",
     "Tax/Section11.lean"
+  ],
+  "retirement_theorems": [
+    "'Tax.Retirement.age_overlap_iff' depends on axioms: [propext, Quot.sound]",
+    "'Tax.Retirement.no_single_applicable_age' depends on axioms: [propext, Quot.sound]",
+    "'Tax.Retirement.first_distribution_years' does not depend on any axioms",
+    "'Tax.Retirement.disputed_loan_days' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Tax.Retirement.from_applicable_date_both_agree' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Tax.Retirement.wildfire_first_day' does not depend on any axioms",
+    "'Tax.Retirement.wildfire_loan_caps' does not depend on any axioms",
+    "'Tax.Retirement.wildfire_75000_loan' does not depend on any axioms",
+    "'Tax.Retirement.indexed_clause_contents' does not depend on any axioms"
   ]
 }

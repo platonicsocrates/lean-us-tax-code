@@ -2,7 +2,11 @@
 
 Lean 4 checked the structure of both federal Title 26 publications and the results of 97,020 citation lookups. The statutory snapshot is the Internal Revenue Code through Public Law 119-154, December 2, 2026. The regulatory snapshot is the GovInfo eCFR Title 26 XML file timestamped December 8, 2026. Each volume’s printed amendment date is recorded separately. The original XML and all 374 referenced regulatory graphics are included. [House release](https://uscode.house.gov/download.html) · [GovInfo regulatory release](https://www.govinfo.gov/bulkdata/ECFR/title-26)
 
-The proof establishes properties of numbering, parentage and reference targets in those editions. It also includes a separate formalization of the percentage calculation in § 11(b). A formal interpretation of the other substantive rules, their effective dates, exceptions and interactions remains open. The Canadian reference project describes the same distinction and publishes corrections to its original figures. [Canadian project](https://github.com/richardsondx/lean-canadian-law) · [Author’s corrections](https://github.com/richardsondx/lean-canadian-law/blob/main/CORRECTIONS.md)
+The corpus proof covers numbering, parentage and citation targets. Separate models cover the § 11(b) corporate rate and specific retirement provisions in §§ 72 and 401. A formal interpretation of taxpayer liability across the entire Code remains open. The structural approach follows the Canadian reference project. [Canadian project](https://github.com/richardsondx/lean-canadian-law) · [Author’s corrections](https://github.com/richardsondx/lean-canadian-law/blob/main/CORRECTIONS.md)
+
+## Retirement rules with conflicting outcomes
+
+For a July 1959 birth and retirement in 2030, two clauses of § 401(a)(9)(C) give the ordinary first distribution deadline as April 1, 2033 and April 1, 2035. Treasury has proposed age 73 for this cohort. For a hypothetical loan on the first day of the 2025 Los Angeles wildfire incident, two definitions of the disaster-loan period produce ceilings of $50,000 and $100,000 under the stated assumptions. A third finding identifies the long-term-care inflation instruction that directs readers to a 10% formula for a $2,500 base amount. The study includes the formal statements, source passages, regulatory context and proposed corrections. [Proofs and sources](findings/README.md) · [Verification record](reports/retirement-proofs.json)
 
 ## One address, two paragraphs
 
